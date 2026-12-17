@@ -3,8 +3,8 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Personal Website</title>
-        <link rel="icon" href="images/icon.png" type="image/png">
+        <title>Personal Website</title><!--The title of this page, for the whole website change every html file-->
+        <link rel="icon" href="images/icon.png" type="image/png"><!--The chrome tab icon of this page, for the whole website change every html file-->
         <link rel="stylesheet" href="./style.css">
     </head>
     <body>
@@ -23,8 +23,18 @@
             <h1>Reading & Watch List</h1>
 
             <div class="items-wall">
+                <!-- Copy this "item" div and paste it down will give you a new review cell. (Maintain within the <div class="items-wall"> tag, also you will have to create seperate names for the png file of your new item.)-->
                 <div class="item">
-                    <img src="images/booksandfilms/example.jpg" alt="Movie Poster/Book Cover">
+                    <img src="images/booksandfilms/movie.png" alt="Movie Poster/Book Cover">
+                    <div class="rating">⭐️⭐️⭐️⭐️⭐️</div>
+                    <p>Movie/Book Title</p>
+                    <div class="review">
+                       Rating/Comments
+                    </div>
+                </div>
+
+                <div class="item">
+                    <img src="images/booksandfilms/book.png" alt="Movie Poster/Book Cover">
                     <div class="rating">⭐️⭐️⭐️⭐️⭐️</div>
                     <p>Movie/Book Title</p>
                     <div class="review">
@@ -33,9 +43,10 @@
                 </div>
 
             </div>
+
         </main>
         
-<!--If you want click instead of hover, delete comment tags.
+<!--If you want click instead of hover, delete comment tags. (Also the comment around .review.show of style.css)
         <script>
             document.querySelectorAll('.item').forEach(item => {
                 item.addEventListener('click', () => {

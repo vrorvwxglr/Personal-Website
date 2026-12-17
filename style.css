@@ -54,9 +54,9 @@
 
 .items-wall {
     display: grid;
-    grid-template-columns: repeat(auto-fill, 180px);
+    grid-template-columns: repeat(auto-fill, 280px);
     justify-content: center;
-    gap: 30px;
+    gap: 0px;
     margin-top: 30px;
 }
 
@@ -103,7 +103,7 @@
     z-index: 10;
 }
 
-/* If you want click instead of hover...
+/* If you want click instead of hover, delete comment tags. (Also in booksandfilms.html)
 .review.show {
     opacity: 1;
     visibility: visible;
